@@ -1,0 +1,43 @@
+.wi {
+    &-input {
+        background-color: white;
+        border: 1px solid #E9E9E9;
+        --padding-start: 9px;
+        --padding-bottom: 12px;
+        --padding-top: 12px;
+        font-size: 14px;
+        &-error {
+            border-color: red;
+            border-width: 2px;
+        }
+        &-document {
+            border: 1pt solid #8D8D8D;
+            padding: 13px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 9px;
+            &-success {
+                border: 2pt solid $success-color !important;
+            }
+        }
+    }
+
+}
+
+.error-msg {
+    font-size: 1rem;
+}
+
+ion-checkbox {
+    --background: white;
+    --border-radius: 3px;
+    --border-style: solid;
+    --border-width: 1px;	
+    --border-color: #E9E9E9;
+    --border-color-checked: #E9E9E9;
+    height: 18px;
+    width: 18px;
+    --size: 15px;	
+    --background-checked: #FBE343;
+}

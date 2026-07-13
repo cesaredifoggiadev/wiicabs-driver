@@ -1,0 +1,27 @@
+ion-button {
+    --border-radius: 3pt;
+    --padding-bottom: 14pt;	
+    --padding-top: 14pt;
+    font-size: 14pt;
+    font-weight: normal;
+    --background: #000000;
+    --background-focused: #FBE343;
+    --background-hover: #FBE343;
+    --background-activated: #FBE343;
+}
+
+ion-back-button {
+    --color: #000000;
+}
+.ion-button-none {
+    all: unset;
+    appearance: none;
+    box-sizing: border-box;
+    outline: none;
+    cursor: pointer;
+    text-decoration: none;
+    --background: transparent;
+    box-shadow: none;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+}

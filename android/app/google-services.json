@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "886421698743",
+    "project_id": "wiicabs-test",
+    "storage_bucket": "wiicabs-test.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886421698743:android:7448cabc57259f8e5d3532",
+        "android_client_info": {
+          "package_name": "com.example.wiicabscustomer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "886421698743-4itoq5sojvm1ijhuon1gm28a76ru04ea.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTSrMr7oMcHPRTyc5_dfe0PtbE_ePm_BA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "886421698743-4itoq5sojvm1ijhuon1gm28a76ru04ea.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "886421698743-4kbnfi20vk12cf8ufig26f3ktt336l4m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "wiicabs.customer.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886421698743:android:da453f5178310a475d3532",
+        "android_client_info": {
+          "package_name": "io.wiicabs.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "886421698743-4itoq5sojvm1ijhuon1gm28a76ru04ea.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTSrMr7oMcHPRTyc5_dfe0PtbE_ePm_BA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "886421698743-4itoq5sojvm1ijhuon1gm28a76ru04ea.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "886421698743-4kbnfi20vk12cf8ufig26f3ktt336l4m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "wiicabs.customer.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

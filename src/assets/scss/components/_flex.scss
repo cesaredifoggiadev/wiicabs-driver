@@ -1,0 +1,23 @@
+.wi {
+    &-flex {
+        display: flex;
+    }
+    &-justify {
+        &-between { justify-content: space-between !important; }
+        &-center { justify-content: center !important; }
+        &-e { justify-content: flex-end !important; }
+        &-s { justify-content: flex-start !important; }
+    }
+
+    &-align {
+        &-between { align-items: space-between !important; }
+        &-center { align-items: center !important; }
+        &-e { align-items: flex-end !important; }
+        &-s { align-items: flex-start !important; }
+    }
+
+    &-flex {
+        &-row { flex-direction: row; }
+        &-column { flex-direction: column; }
+    }
+}

@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkwiicabs_driver"]=self["webpackChunkwiicabs_driver"]||[]).push([[1589],{1589:function(e,r,s){s.r(r),s.d(r,{AppTrackingTransparencyWeb:function(){return i}});var t=s(9895);class i extends t.Uw{getStatus(){return Promise.resolve({status:"authorized"})}requestPermission(){return Promise.resolve({status:"authorized"})}}}}]);
+//# sourceMappingURL=1589.d13c7ae1.js.map

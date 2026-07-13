@@ -1,0 +1,8 @@
+app_identifier("wiicabs.customer.app") # The bundle identifier of your app
+apple_id("cesare.difoggia@outlook.it") # Your Apple email address
+
+itc_team_id("125203143") # App Store Connect Team ID
+team_id("AZ96K7ZG29") # Developer Portal Team ID
+
+# For more information about the Appfile, see:
+#     https://docs.fastlane.tools/advanced/#appfile

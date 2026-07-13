@@ -1,0 +1,15 @@
+{
+	"appId": "wiicabs.driver.app",
+	"appName": "WiiCabs Driver",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"plugins": {
+		"PushNotifications": {
+			"presentationOptions": [
+				"badge",
+				"sound",
+				"alert"
+			]
+		}
+	}
+}

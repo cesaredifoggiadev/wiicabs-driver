@@ -1,0 +1,13 @@
+.wi-icon {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  max-width: 30px;
+  &-image {
+    height: 23px;
+    width: 23px;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+}

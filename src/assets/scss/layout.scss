@@ -1,0 +1,51 @@
+ion-content.wi-page {
+  height: 100%;
+  --ion-background-color: #FAFAFA;
+  background-color: #FAFAFA;
+}
+
+
+.wi-tutorial {
+  display: flex;
+  flex-direction: column;
+  height: 80%;
+  justify-content: space-between;
+  overflow: auto;
+  &-content {
+    display: flex;
+    flex-direction: column;
+  }
+  &-footer {
+    margin-bottom: 50px;
+    text-align: center;
+    a {
+      color: #121212;
+    }
+  }
+}
+
+ion-header {
+    border-bottom: 1pt solid #F0F0F0;
+    box-shadow: none;
+}
+
+.header-md::after {
+    background-image: none !important;
+}
+
+.wi-loader {
+  --background: transparent;
+  --spinner-color: #121212;
+}
+
+.wi-opacity-5 {
+  opacity: .5;
+}
+
+.wi-none {
+  display: none;
+}
+
+.wi-r-3{
+  border-radius: 3px;
+}

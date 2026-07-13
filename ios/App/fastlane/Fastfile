@@ -1,0 +1,62 @@
+# This file contains the fastlane.tools configuration
+# You can find the documentation at https://docs.fastlane.tools
+#
+# For a list of all available actions, check out
+#
+#     https://docs.fastlane.tools/actions
+#
+# For a list of all available plugins, check out
+#
+#     https://docs.fastlane.tools/plugins/available-plugins
+#
+
+# Uncomment the line if you want fastlane to automatically update itself
+# update_fastlane
+
+default_platform(:ios)
+
+platform :ios do
+  desc "Deploy on testflyght and app store connect"
+  before_all do
+    setup_circle_ci
+  end
+  lane :beta do
+    # add actions here: https://docs.fastlane.tools/actions
+    sync_code_signing(type: "appstore")    # see code signing guide for more information
+    build_app
+    upload_to_testflight(
+      skip_waiting_for_build_processing: true,
+      beta_app_review_info: {
+        contact_email: "info@deepindev.com",
+        contact_first_name: "Connect",
+        contact_last_name: "API",
+        contact_phone: "393894478882",
+        demo_account_name: "demo@wiicabs.com",
+        demo_account_password: "connectapi",
+        notes: "this is review note for the reviewer <3 thank you for reviewing"
+      },
+      localized_app_info: {
+        "default": {
+          feedback_email: "info@deepindev.com",
+          marketing_url: "https://wiicabs.it/marketing",
+          privacy_policy_url: "https://wiicabs.it/privacy",
+          description: "Default description",
+        },
+        "en-GB": {
+          feedback_email: "info@deepindev.com",
+          marketing_url: "https://wiicabs.it/marketing",
+          privacy_policy_url: "https://wiicabs.it/privacy",
+          description: "en-gb description",
+        }
+      },
+      localized_build_info: {
+        "default": {
+          whats_new: "Default changelog",
+        },
+        "en-GB": {
+          whats_new: "en-gb changelog",
+        }
+      }
+    )
+  end
+end

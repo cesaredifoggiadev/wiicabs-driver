@@ -1,0 +1,7 @@
+{
+  "name": "WiiCabsDriver",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue"
+}

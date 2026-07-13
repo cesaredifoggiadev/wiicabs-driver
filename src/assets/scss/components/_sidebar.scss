@@ -1,0 +1,56 @@
+.wi-menu {
+
+  &-header {
+    position: relative;
+    padding: 45px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    &-close {
+      position: absolute;
+      right: 0;
+      top: 0;
+      z-index: 9999999999999999999;
+      padding: 45px 18px;
+      ion-icon {
+        font-size: 19pt;
+        color: white;
+      }
+    }
+    &-pic {
+      width: 81px;
+      height: 81px;
+      border-radius: 9px;
+      background-color: white;
+    }
+  }
+  &-content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 43px 35px;
+    height: 100%;
+    overflow: auto;
+    &-items {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+      align-items: center;
+      color: black;
+      margin-bottom: 10px; 
+    }
+  }
+}
+
+.menu-content-open {
+  pointer-events: unset !important;
+}
+  
+//If z-index show behind main layer use this option:
+.menu-content.menu-content-open {
+  z-index: 200000;
+}
+  
+  

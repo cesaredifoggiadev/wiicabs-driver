@@ -1,0 +1,6 @@
+"use strict";(self["webpackChunkwiicabs_driver"]=self["webpackChunkwiicabs_driver"]||[]).push([[1795,5213,2034],{5213:function(t,r,n){n.r(r),n.d(r,{i:function(){return e}});
+/*!
+ * (C) Ionic http://ionicframework.com - MIT License
+ */
+var e=function(t){return t&&""!==t.dir?"rtl"===t.dir.toLowerCase():"rtl"===(null===document||void 0===document?void 0:document.dir.toLowerCase())}},2034:function(t,r,n){n.r(r),n.d(r,{createSwipeBackGesture:function(){return o}});var e=n(8395),i=n(5213),u=n(1065),o=(n(1033),function(t,r,n,o,a){var c=t.ownerDocument.defaultView,d=(0,i.i)(t),s=function(t){var r=50,n=t.startX;return d?n>=c.innerWidth-r:n<=r},f=function(t){return d?-t.deltaX:t.deltaX},l=function(t){return d?-t.velocityX:t.velocityX},v=function(n){return d=(0,i.i)(t),s(n)&&r()},h=function(t){var r=f(t),n=r/c.innerWidth;o(n)},w=function(t){var r=f(t),n=c.innerWidth,i=r/n,u=l(t),o=n/2,d=u>=0&&(u>.2||r>o),s=d?1-i:i,v=s*n,h=0;if(v>5){var w=v/Math.abs(u);h=Math.min(w,540)}a(d,i<=0?.01:(0,e.l)(0,i,.9999),h)};return(0,u.createGesture)({el:t,gestureName:"goback-swipe",gesturePriority:40,threshold:10,canStart:v,onStart:n,onMove:h,onEnd:w})})}}]);
+//# sourceMappingURL=1795.01d55638.js.map

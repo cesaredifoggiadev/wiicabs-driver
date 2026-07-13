@@ -1,0 +1,6 @@
+"use strict";(self["webpackChunkwiicabs_driver"]=self["webpackChunkwiicabs_driver"]||[]).push([[4612],{4612:function(e,n,t){t.r(n),t.d(n,{startFocusVisible:function(){return i}});
+/*!
+ * (C) Ionic http://ionicframework.com - MIT License
+ */
+var o="ion-focused",r="ion-focusable",s=["Tab","ArrowDown","Space","Escape"," ","Shift","Enter","ArrowLeft","ArrowRight","ArrowUp","Home","End"],i=function(e){var n=[],t=!0,i=e?e.shadowRoot:document,c=e||document.body,u=function(e){n.forEach((function(e){return e.classList.remove(o)})),e.forEach((function(e){return e.classList.add(o)})),n=e},a=function(){t=!1,u([])},d=function(e){t=s.includes(e.key),t||u([])},f=function(e){if(t&&void 0!==e.composedPath){var n=e.composedPath().filter((function(e){return!!e.classList&&e.classList.contains(r)}));u(n)}},v=function(){i.activeElement===c&&u([])};i.addEventListener("keydown",d),i.addEventListener("focusin",f),i.addEventListener("focusout",v),i.addEventListener("touchstart",a),i.addEventListener("mousedown",a);var E=function(){i.removeEventListener("keydown",d),i.removeEventListener("focusin",f),i.removeEventListener("focusout",v),i.removeEventListener("touchstart",a),i.removeEventListener("mousedown",a)};return{destroy:E,setFocus:u}}}}]);
+//# sourceMappingURL=4612.bc064ac8.js.map

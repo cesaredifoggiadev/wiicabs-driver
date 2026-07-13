@@ -1,0 +1,40 @@
+.wi {
+    &-text {
+        &-xxl { font-size: 30px; }
+        &-xl { font-size: 26px; }
+        &-l { font-size: 20px; }
+        &-m { font-size: 16px; }
+        &-xs { font-size: 13px; }
+        &-xxs { font-size: 10px; }
+
+        &-extra-bold { font-weight: 900; }
+        &-bold { font-weight: bold !important; }
+        &-normal { font-weight: normal; }
+        &-italic { font-style: italic; }
+        &-underline { text-decoration: underline; }
+
+        &-right { text-align: right; }
+        &-center { text-align: center; }
+        &-left { text-align: left; }
+        &-ellipsis { text-overflow: ellipsis; }
+    }
+
+    &-color {
+        &-primary { color: $primary-color !important; }
+        &-secondary { color: $secondary-color !important; }
+        &-warn { color: $warn-color !important; }
+        &-error { color: $error-color !important; }
+        &-success { color: $success-color !important; }
+        &-white { color: white !important; }
+        &-black { color: #000000 !important; }
+    }
+}
+
+
+.wi{
+    &-font{
+        &-lato{
+            font-family: 'Lato', 'regular';
+        }
+    }
+}
